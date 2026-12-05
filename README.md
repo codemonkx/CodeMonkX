@@ -3,11 +3,9 @@
 
 🌱 I’m learning Python and Rust  <br>
 
-🚀 My goal is to become a Successful programmer  and contribute to impactful projects  <br>
-
 🎮 Outside coding, I enjoy gaming, exploring tech trends, and listen to music a lot<br>
 
-⚡ Fun fact: I love building small projects to apply what I learn every day  <br>
+⚡ Fun fact: I love building small projects <br>
 
 
 ## 🌐 Socials:
