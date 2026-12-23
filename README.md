@@ -2,7 +2,7 @@
 
 Student exploring programming & UI design, currently learning **Python** and **Rust** on **Arch Linux**.
 
-- **Building:** [PacTune](https://github.com/codemonkx/PacTune) — offline music listening in Rust
+- **Building:** [FlacBox](https://github.com/codemonkx/FlacBox) — lossless audio & music player
 - **Stack:** Python · Rust · HTML · CSS · Figma · Git · Arch Linux
 - **Outside code:** Gaming, exploring tech trends, and listening to music
 
