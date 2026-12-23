@@ -1,8 +1,10 @@
 ## Hi, I'm Monk (aka CodeMonkX)
 
-I'm a 2026 graduate currently diving deep into **ML, LLMs, and RAG**, learning by building real things along the way.  
-Outside of AI, I enjoy tinkering on **Arch Linux** with **Python** and **Rust**—and working on projects like [FlacBox](https://github.com/codemonkx/FlacBox).  
-Right now, I'm actively on the **job hunt** and open to exciting roles where I can learn fast, ship code, and grow.
+I'm a 2026 graduate learning **ML, LLMs, and RAG** by building small projects.
+
+I like working on **Arch Linux** with **Python** and **Rust**, including projects like [FlacBox](https://github.com/codemonkx/FlacBox).
+
+Right now, I'm looking for a job where I can keep learning, build useful things, and grow.
 
 ---
 
