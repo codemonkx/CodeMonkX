@@ -27,6 +27,19 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Remove progress bar from snake SVGs
+        run: |
+          python3 -c '
+          import glob, re
+          for path in glob.glob("dist/*.svg"):
+              with open(path, "r", encoding="utf-8") as f:
+                  svg = f.read()
+              svg = re.sub(r"<rect class=\"u [^\"]*\"[^>]*/>", "", svg)
+              svg = svg.replace("viewBox=\"-16 -32 880 192\" width=\"880\" height=\"192\"", "viewBox=\"-16 -32 880 164\" width=\"880\" height=\"164\"")
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+          '
+
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v4
         with:
