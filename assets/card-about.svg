@@ -1,0 +1,28 @@
+<svg width="420" height="190" viewBox="0 0 420 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="420" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11151d"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="190" rx="14" fill="url(#cardBg)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="188.5" rx="13.25" stroke="#262c36" stroke-width="1.5"/>
+
+  <!-- Card Header -->
+  <text x="24" y="34" fill="#f43f5e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">ABOUT ME</text>
+  <line x1="24" y1="46" x2="396" y2="46" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Rows -->
+  <text x="24" y="74" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Focus</text>
+  <text x="118" y="74" fill="#e6edf3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="500">Programming &amp; UI Design</text>
+
+  <text x="24" y="104" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Learning</text>
+  <text x="118" y="104" fill="#e6edf3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="500">Python &amp; Rust</text>
+
+  <text x="24" y="134" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">System</text>
+  <text x="118" y="134" fill="#e6edf3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="500">Arch Linux (BTW)</text>
+
+  <text x="24" y="164" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Off-screen</text>
+  <text x="118" y="164" fill="#e6edf3" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="500">Gaming, Tech Trends &amp; Music</text>
+</svg>

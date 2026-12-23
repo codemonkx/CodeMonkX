@@ -1,29 +1,19 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="CodeMonkX Header" width="100%" />
-
-  <br /><br />
-
-  <a href="https://linkedin.com/in/nithin-devigner/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Discord-madara.exee-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: madara.exee" />
-  <a href="https://github.com/codemonkx?tab=repositories"><img src="https://img.shields.io/badge/Projects-PacTune%20%26%20More-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Projects" /></a>
+  <img src="./assets/hero.svg" alt="CodeMonkX" width="100%" />
 </div>
 
----
+<p align="center">
+  <img src="./assets/card-about.svg" alt="About CodeMonkX" width="49%" />
+  <a href="https://github.com/codemonkx/PacTune"><img src="./assets/card-project.svg" alt="Featured Project: PacTune" width="49%" /></a>
+</p>
 
-### `~/about-me`
-
-```yaml
-user:      CodeMonkX (he/him)
-os:        Arch Linux (BTW)
-role:      Student exploring programming & design
-learning:  Python & Rust
-building:  Small projects — check out PacTune!
-afk:       Gaming, tech trends, and listening to music
-```
-
----
-
-### `~/contributions`
+<p align="center">
+  <a href="https://linkedin.com/in/nithin-devigner/">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  Discord: <code>madara.exee</code>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/codemonkx?tab=repositories">All Repositories</a>
+</p>
 
 <div align="center">
   <picture>
