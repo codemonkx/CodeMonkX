@@ -23,25 +23,6 @@ afk:       Gaming, tech trends, and listening to music
 
 ---
 
-### `~/tech-stack`
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,rust,html,css,figma,git,arch" alt="Tech Stack: Python, Rust, HTML, CSS, Figma, Git, Arch Linux" />
-  </a>
-</div>
-
----
-
-### `~/github-stats`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=codemonkx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="CodeMonkX GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codemonkx&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
----
-
 ### `~/contributions`
 
 <div align="center">
