@@ -1,10 +1,8 @@
 ## Hey, I'm CodeMonkX
 
-Student exploring programming & UI design, currently learning **Python** and **Rust** on **Arch Linux**.
-
-- **Building:** [FlacBox](https://github.com/codemonkx/FlacBox) — lossless audio & music player
-- **Stack:** Python · Rust · HTML · CSS · Figma · Git · Arch Linux
-- **Outside code:** Gaming, exploring tech trends, and listening to music
+I'm a student who loves bouncing between code and UI design—usually tinkering on **Arch Linux** with **Python**, **Rust**, and **Figma**.  
+Lately, I've been pouring my time into small, hands-on projects like [FlacBox](https://github.com/codemonkx/FlacBox) to make offline, lossless music listening feel effortless.  
+When I step away from the terminal, you'll probably find me gaming, keeping up with new tech trends, or deep in a playlist.
 
 ---
 
