@@ -1,24 +1,19 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="CodeMonkX" width="100%" />
-</div>
+## Hey, I'm CodeMonkX
 
-<p align="center">
-  <img src="./assets/card-about.svg" alt="About CodeMonkX" width="49%" />
-  <a href="https://github.com/codemonkx/PacTune"><img src="./assets/card-project.svg" alt="Featured Project: PacTune" width="49%" /></a>
-</p>
+Student exploring programming & UI design, currently learning **Python** and **Rust** on **Arch Linux**.
 
-<p align="center">
-  <a href="https://linkedin.com/in/nithin-devigner/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  Discord: <code>madara.exee</code>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/codemonkx?tab=repositories">All Repositories</a>
-</p>
+- **Building:** [PacTune](https://github.com/codemonkx/PacTune) — offline music listening in Rust
+- **Stack:** Python · Rust · HTML · CSS · Figma · Git · Arch Linux
+- **Outside code:** Gaming, exploring tech trends, and listening to music
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codemonkx/CodeMonkX/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codemonkx/CodeMonkX/output/github-snake.svg" />
-    <img alt="GitHub Contributions Snake" src="https://raw.githubusercontent.com/codemonkx/CodeMonkX/output/github-snake-dark.svg" />
-  </picture>
-</div>
+---
+
+**Connect:** [LinkedIn](https://linkedin.com/in/nithin-devigner/) · Discord: `madara.exee`
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codemonkx/CodeMonkX/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codemonkx/CodeMonkX/output/github-snake.svg" />
+  <img alt="GitHub Contributions Snake" src="https://raw.githubusercontent.com/codemonkx/CodeMonkX/output/github-snake-dark.svg" />
+</picture>
