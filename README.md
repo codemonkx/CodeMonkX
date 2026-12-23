@@ -1,8 +1,8 @@
-## Hey, I'm CodeMonkX
+## Hi, I'm Monk (aka CodeMonkX)
 
-I'm a student who loves bouncing between code and UI design—usually tinkering on **Arch Linux** with **Python**, **Rust**, and **Figma**.  
-Lately, I've been pouring my time into small, hands-on projects like [FlacBox](https://github.com/codemonkx/FlacBox) to make offline, lossless music listening feel effortless.  
-When I step away from the terminal, you'll probably find me gaming, keeping up with new tech trends, or deep in a playlist.
+I'm a 2026 graduate currently diving deep into **ML, LLMs, and RAG**, learning by building real things along the way.  
+Outside of AI, I enjoy tinkering on **Arch Linux** with **Python** and **Rust**—and working on projects like [FlacBox](https://github.com/codemonkx/FlacBox).  
+Right now, I'm actively on the **job hunt** and open to exciting roles where I can learn fast, ship code, and grow.
 
 ---
 
