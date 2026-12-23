@@ -29,6 +29,7 @@ jobs:
 
       - name: Remove progress bar from snake SVGs
         run: |
+          sudo chown -R "$USER:$USER" dist
           python3 -c '
           import glob, re
           for path in glob.glob("dist/*.svg"):
