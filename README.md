@@ -2,7 +2,7 @@
 
 I'm a 2026 graduate learning **ML, LLMs, and RAG** by building small projects.
 
-I like working on **Arch Linux** with **Python** and **Rust**, including projects like [FlacBox](https://github.com/codemonkx/FlacBox).
+I like working on **Arch Linux** with **Python** , **ML** and **LLMs** including projects like [FlacBox](https://github.com/codemonkx/FlacBox).
 
 Right now, I'm looking for a job where I can keep learning, build useful things, and grow.
 
